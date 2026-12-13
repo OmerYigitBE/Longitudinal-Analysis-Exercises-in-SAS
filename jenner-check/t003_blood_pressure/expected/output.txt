@@ -1,0 +1,401 @@
+                                                  Blood Pressure Data              09:37 Sunday, December 13, 2026     1
+
+                               Obs    meas         time      id     bp    slope    intsys
+
+                                 1    systolic     before     1    210      0         1
+                                 2    systolic     before     2    169      0         1
+                                 3    systolic     before     3    187      0         1
+                                 4    systolic     before     4    160      0         1
+                                 5    systolic     before     5    167      0         1
+                                 6    systolic     before     6    176      0         1
+                                 7    systolic     before     7    185      0         1
+                                 8    systolic     before     8    206      0         1
+                                 9    systolic     before     9    173      0         1
+                                10    systolic     before    10    146      0         1
+                                11    systolic     before    11    174      0         1
+                                12    systolic     before    12    201      0         1
+                                13    systolic     before    13    198      0         1
+                                14    systolic     before    14    148      0         1
+                                15    systolic     before    15    154      0         1
+                                16    systolic     after      1    201      1         1
+                                17    systolic     after      2    165      1         1
+                                18    systolic     after      3    166      1         1
+                                19    systolic     after      4    157      1         1
+                                20    systolic     after      5    147      1         1
+                                21    systolic     after      6    145      1         1
+                                22    systolic     after      7    168      1         1
+                                23    systolic     after      8    180      1         1
+                                24    systolic     after      9    147      1         1
+                                25    systolic     after     10    136      1         1
+                                26    systolic     after     11    151      1         1
+                                27    systolic     after     12    168      1         1
+                                28    systolic     after     13    179      1         1
+                                29    systolic     after     14    129      1         1
+                                30    systolic     after     15    131      1         1
+                                31    diastolic    before     1    130      0         0
+                                32    diastolic    before     2    122      0         0
+                                33    diastolic    before     3    124      0         0
+                                34    diastolic    before     4    104      0         0
+                                35    diastolic    before     5    112      0         0
+                                36    diastolic    before     6    101      0         0
+                                37    diastolic    before     7    121      0         0
+                                38    diastolic    before     8    124      0         0
+                                39    diastolic    before     9    115      0         0
+                                40    diastolic    before    10    102      0         0
+                                41    diastolic    before    11     98      0         0
+                                42    diastolic    before    12    119      0         0
+                                43    diastolic    before    13    106      0         0
+                                44    diastolic    before    14    107      0         0
+                                45    diastolic    before    15    100      0         0
+                                46    diastolic    after      1    125      1         0
+                                47    diastolic    after      2    121      1         0
+                                48    diastolic    after      3    121      1         0
+                                49    diastolic    after      4    106      1         0
+                                50    diastolic    after      5    101      1         0
+                                51    diastolic    after      6     85      1         0
+                                52    diastolic    after      7     98      1         0
+                                53    diastolic    after      8    105      1         0
+                                54    diastolic    after      9    103      1         0
+                                55    diastolic    after     10     98      1         0
+                                56    diastolic    after     11     90      1         0
+                                57    diastolic    after     12     98      1         0
+                                58    diastolic    after     13    110      1         0
+                                59    diastolic    after     14    103      1         0
+                                60    diastolic    after     15     82      1         0
+
+                                      Model 1: 4x4 unstructured covariance matrix                                      2
+                                                                                   09:37 Sunday, December 13, 2026
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                      WORK.BLOOD1
+                                       Dependent Variable                     bp
+                                       Covariance Structure         Unstructured
+                                       Subject Effect                         id
+                                       Estimation Method                    REML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                
+
+                                Class       Levels  Values                             
+                                --------  --------  -----------------------------------
+                                time             2  after before                       
+                                meas             2  diastolic systolic                 
+                                id              15  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+
+                                                      Dimensions           
+
+                                            Covariance Parameters        10
+                                            Columns in X                  4
+                                            Columns in Z                  0
+                                            Subjects                     15
+                                            Max Obs per Subject           4
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            60
+                                       Number of Observations Used            60
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     483.80015823            
+                                          1            1     420.09454969  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            UN(1,1)   id          422.92          159.85      2.65    0.0041
+                            UN(2,1)   id          370.79          148.01      2.51    0.0122
+                            UN(2,2)   id          400.14          151.24      2.65    0.0041
+                            UN(3,1)   id          143.17         69.1155      2.07    0.0383
+                            UN(3,2)   id          153.07         69.3404      2.21    0.0273
+                            UN(3,3)   id          109.67         41.4501      2.65    0.0041
+                            UN(4,1)   id          105.08         74.5031      1.41    0.1584
+                            UN(4,2)   id          166.29         80.5023      2.07    0.0389
+                            UN(4,3)   id         96.5476         43.5964      2.21    0.0268
+                            UN(4,4)   id          157.64         59.5816      2.65    0.0041
+
+                                              Estimated R Matrix for id 1           
+
+                                         Row      Col1      Col2      Col3      Col4
+                                    --------  --------  --------  --------  --------
+                                           1    422.92    370.79    143.17    105.08
+                                           2    370.79    400.14    153.07    166.29
+                                           3    143.17    153.07    109.67   96.5476
+                                           4    105.08    166.29   96.5476    157.64
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood        420.1
+                                           AIC (Smaller is Better)      440.1
+                                           AICC (Smaller is Better)     445.0
+                                           BIC (Smaller is Better)      447.2
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   9       63.71      <.0001
+
+                                               Solution for Fixed Effects                              
+
+                 Effect     time      meas       Estimate  Standard Error        DF   t Value  Pr > |t|
+                 ---------  --------  ---------  --------  --------------  --------  --------  --------
+                 meas*time  after     diastolic    103.07          3.2418        15     31.79    <.0001
+                 meas*time  after     systolic     158.00          5.1649        15     30.59    <.0001
+                 meas*time  before    diastolic    112.33          2.7039        15     41.54    <.0001
+                 meas*time  before    systolic     176.93          5.3099        15     33.32    <.0001
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   meas*time         4        15    523.71    <.0001
+
+                                                       Estimates                                           
+
+             Label     Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+             --------  --------  --------------  --------  --------  --------  --------  --------  --------
+             trt_sys    18.9333          2.3309        15      8.12    <.0001      0.05   13.9652   23.9015
+             trt_dia     9.2667          2.2243        15      4.17    0.0008      0.05    4.5258   14.0075
+                                         Model 2: unstructured-by-unstructured     09:37 Sunday, December 13, 2026     3
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                      WORK.BLOOD1
+                                       Dependent Variable                     bp
+                                       Covariance Structure                UN@UN
+                                       Subject Effect                         id
+                                       Estimation Method                    REML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                
+
+                                Class       Levels  Values                             
+                                --------  --------  -----------------------------------
+                                time             2  after before                       
+                                meas             2  diastolic systolic                 
+                                id              15  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         5
+                                            Columns in X                  4
+                                            Columns in Z                  0
+                                            Subjects                     15
+                                            Max Obs per Subject           4
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            60
+                                       Number of Observations Used            60
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     483.80015823            
+                                          1            2    8878.24269056  0.68832443
+                                          2            1    4932.01613804  0.67076229
+                                          3            1    2815.31700854  0.64141679
+                                          4            1    1678.69518894  0.59076024
+                                          5            1    1071.06439227  0.50874704
+                                          6            1     750.12459670  0.39489946
+                                          7            1     583.95251464  0.27017686
+                                          8            1     499.53885772  0.16415848
+                                          9            1     457.47849003  0.08493521
+                                         10            1     438.30194302  0.03460434
+                                         11            1     431.10229911  0.00942658
+                                         12            1     429.27820928  0.00114464
+                                         13            1     429.07519680  0.00002453
+                                         14            1     429.07113517  0.00000001
+                                         15            1     429.07113300  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                   
+
+                          Cov Parm      Subject   Estimate  Standard Error   Z Value      Pr Z
+                          ------------  --------  --------  --------------  --------  --------
+                          MEAS UN(1,1)  id          175.64         61.3572      2.86    0.0021
+                          MEAS UN(2,1)  id          157.65         62.4675      2.52    0.0116
+                          MEAS UN(2,2)  id          348.89          110.45      3.16    0.0008
+                          TIME UN(2,1)  id          0.7977          0.1101      7.25    <.0001
+                          TIME UN(2,2)  id          0.9252          0.2014      4.59    <.0001
+
+                                              Estimated R Matrix for id 1           
+
+                                         Row      Col1      Col2      Col3      Col4
+                                    --------  --------  --------  --------  --------
+                                           1    322.81    278.31    145.87    125.76
+                                           2    278.31    348.89    125.76    157.65
+                                           3    145.87    125.76    162.51    140.10
+                                           4    125.76    157.65    140.10    175.64
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood        429.1
+                                           AIC (Smaller is Better)      439.1
+                                           AICC (Smaller is Better)     440.3
+                                           BIC (Smaller is Better)      442.6
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   4       54.73      <.0001
+
+                                               Solution for Fixed Effects                              
+
+                 Effect     time      meas       Estimate  Standard Error        DF   t Value  Pr > |t|
+                 ---------  --------  ---------  --------  --------------  --------  --------  --------
+                 meas*time  after     diastolic    103.07          3.4219        41     30.12    <.0001
+                 meas*time  after     systolic     158.00          4.8228        41     32.76    <.0001
+                 meas*time  before    diastolic    112.33          3.2915        41     34.13    <.0001
+                 meas*time  before    systolic     176.93          4.6390        41     38.14    <.0001
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   meas*time         4        41    407.02    <.0001
+
+                                                       Estimates                                           
+
+             Label     Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+             --------  --------  --------------  --------  --------  --------  --------  --------  --------
+             trt_sys    18.9333          2.7698        41      6.84    <.0001      0.05   13.3396   24.5271
+             trt_dia     9.2667          1.9652        41      4.72    <.0001      0.05    5.2978   13.2355
+                                       Model 3: unstructured-by-compound symmetry                                      4
+                                                                                   09:37 Sunday, December 13, 2026
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                      WORK.BLOOD1
+                                       Dependent Variable                     bp
+                                       Covariance Structure                UN@CS
+                                       Subject Effect                         id
+                                       Estimation Method                    REML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                
+
+                                Class       Levels  Values                             
+                                --------  --------  -----------------------------------
+                                time             2  after before                       
+                                meas             2  diastolic systolic                 
+                                id              15  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         4
+                                            Columns in X                  4
+                                            Columns in Z                  0
+                                            Subjects                     15
+                                            Max Obs per Subject           4
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            60
+                                       Number of Observations Used            60
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     483.80015823            
+                                          1            2    6678.36702155  0.65484661
+                                          2            1    3854.75673184  0.63984032
+                                          3            1    2281.20546739  0.61115232
+                                          4            1    1409.27778803  0.55947527
+                                          5            1     931.26665970  0.47589591
+                                          6            1     674.08185309  0.36105187
+                                          7            1     540.10593390  0.23426392
+                                          8            1     474.03034773  0.12564042
+                                          9            1     444.29286457  0.05356490
+                                         10            1     432.87264224  0.01621925
+                                         11            1     429.67044240  0.00251148
+                                         12            1     429.21504294  0.00009216
+                                         13            1     429.19960921  0.00000016
+                                         14            1     429.19958364  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                   
+
+                          Cov Parm      Subject   Estimate  Standard Error   Z Value      Pr Z
+                          ------------  --------  --------  --------------  --------  --------
+                          MEAS UN(1,1)  id          172.31         59.9489      2.87    0.0020
+                          MEAS UN(2,1)  id          153.18         59.4649      2.58    0.0100
+                          MEAS UN(2,2)  id          333.87         96.6691      3.45    0.0003
+                          TIME CS       id          0.8305         0.06280     13.22    <.0001
+
+                                              Estimated R Matrix for id 1           
+
+                                         Row      Col1      Col2      Col3      Col4
+                                    --------  --------  --------  --------  --------
+                                           1    333.87    277.27    153.18    127.21
+                                           2    277.27    333.87    127.21    153.18
+                                           3    153.18    127.21    172.31    143.10
+                                           4    127.21    153.18    143.10    172.31
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood        429.2
+                                           AIC (Smaller is Better)      437.2
+                                           AICC (Smaller is Better)     438.0
+                                           BIC (Smaller is Better)      440.0
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   3       54.60      <.0001
+
+                                               Solution for Fixed Effects                              
+
+                 Effect     time      meas       Estimate  Standard Error        DF   t Value  Pr > |t|
+                 ---------  --------  ---------  --------  --------------  --------  --------  --------
+                 meas*time  after     diastolic    103.07          3.3893        41     30.41    <.0001
+                 meas*time  after     systolic     158.00          4.7178        41     33.49    <.0001
+                 meas*time  before    diastolic    112.33          3.3893        41     33.14    <.0001
+                 meas*time  before    systolic     176.93          4.7178        41     37.50    <.0001
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   meas*time         4        41    394.34    <.0001
+
+                                                       Estimates                                           
+
+             Label     Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+             --------  --------  --------------  --------  --------  --------  --------  --------  --------
+             trt_sys    18.9333          2.7472        41      6.89    <.0001      0.05   13.3853   24.4813
+             trt_dia     9.2667          1.9736        41      4.70    <.0001      0.05    5.2810   13.2524

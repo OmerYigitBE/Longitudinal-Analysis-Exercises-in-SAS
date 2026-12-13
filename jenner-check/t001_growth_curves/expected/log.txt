@@ -1,0 +1,107 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname longit './';
+NOTE: Library LONGIT assigned path=./.
+3          data longit.growthgv;
+4            input height child age group;
+5          datalines;
+106        ;
+107        run;
+
+NOTE: The data set LONGIT.GROWTHGV has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+108
+109        /* EXERCISE 1: GROWTH CURVES*/
+110
+111        libname longit './';
+NOTE: Library LONGIT assigned path=./.
+112
+113        data growthgv;
+114        	set longit.growthgv;
+115        run;
+
+NOTE: There were 100 observations read from the data set LONGIT.GROWTHGV.
+NOTE: The data set WORK.GROWTHGV has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        proc print data=growthgv;
+118        run;
+
+NOTE: There were 100 observations read from the data set WORK.GROWTHGV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119
+120        * 1. Full multivariate model;
+121
+122        proc mixed data=growthgv method=ml;
+123        class child group age;
+124        model height = group age group*age / solution;
+125        repeated age / type=un subject=child r rcorr;
+126        run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.33 seconds
+      cpu time            0.31 seconds
+      
+
+127
+128        proc mixed data=growthgv method=ml;
+129        class child group age;
+130        model height = group*age / noint solution;
+131        repeated age / type=un subject=child r rcorr;
+132        run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.23 seconds
+      cpu time            0.23 seconds
+      
+
+133
+134        * 2. Simplified mean structure;
+135
+136        data test;
+137        set growthgv;
+138        age = age-6;
+139        ageclss = age;
+140        run;
+
+NOTE: There were 100 observations read from the data set WORK.GROWTHGV.
+NOTE: The data set WORK.TEST has 100 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+141
+142        proc print data=test;
+143        run;
+
+NOTE: There were 100 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+144
+145        proc mixed data=test method=ml ;
+146        class child group ageclss ;
+147        model height = group group*age / solution noint;
+148        repeated ageclss / type=un subject=child r rcorr;
+149        run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.22 seconds
+      cpu time            0.22 seconds
+      
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-13T09:50:00Z",
+  "_captured_run_id": "r_c00bc2cd0d914f1189d29188d42b6063",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 100 observations read from the data set LONGIT.GROWTHGV.",
+    "NOTE: There were 100 observations read from the data set WORK.GROWTHGV.",
+    "NOTE: Convergence criteria met."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
