@@ -1,0 +1,94 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname longit './';
+NOTE: Library LONGIT assigned path=./.
+3          data longit.blood;
+4            length meas $9 time $6;
+5            input id bp meas $ time $;
+6          datalines;
+67         ;
+68         run;
+
+NOTE: The data set LONGIT.BLOOD has 60 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+69
+70         /* EXERCISE 5: BLOOD PRESSURE DATA*/
+71
+72         libname longit './';
+NOTE: Library LONGIT assigned path=./.
+73
+74         * 1. Basic program;
+75
+76         data blood1;
+77         	set longit.blood;
+78         	slope = (time = 'after');
+79         	intsys = (meas = 'systolic');
+80         run;
+
+NOTE: There were 60 observations read from the data set LONGIT.BLOOD.
+NOTE: The data set WORK.BLOOD1 has 60 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+81
+82         proc print data=blood1;
+83         title 'Blood Pressure Data';
+84         run;
+
+NOTE: There were 60 observations read from the data set WORK.BLOOD1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86         proc mixed data = blood1 covtest;
+87         title "Model 1: 4x4 unstructured covariance matrix";
+88         class time meas id;
+89         model bp = meas*time / noint s;
+90         repeated / type=un subject = id r;
+91         estimate "trt_sys" meas*time 0 -1 0 1 / cl alpha = 0.05;
+92         estimate "trt_dia" meas*time -1 0 1 0 / cl alpha = 0.05;
+93         run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.26 seconds
+      cpu time            0.25 seconds
+      
+
+94
+95         proc mixed data = blood1 covtest;
+96         title "Model 2: unstructured-by-unstructured";
+97         class time meas id;
+98         model bp = meas*time / noint s;
+99         repeated meas time / type=un@un subject = id r;
+100        estimate "trt_sys" meas*time 0 -1 0 1 / cl alpha = 0.05;
+101        estimate "trt_dia" meas*time -1 0 1 0 / cl alpha = 0.05;
+102        run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.22 seconds
+      cpu time            0.22 seconds
+      
+
+103
+104        proc mixed data = blood1 covtest;
+105        title "Model 3: unstructured-by-compound symmetry";
+106        class time meas id;
+107        model bp = meas*time / noint s;
+108        repeated meas time / type=un@cs subject = id r;
+109        estimate "trt_sys" meas*time 0 -1 0 1 / cl alpha = 0.05;
+110        estimate "trt_dia" meas*time -1 0 1 0 / cl alpha = 0.05;
+111        run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.26 seconds
+      cpu time            0.26 seconds
+      
+

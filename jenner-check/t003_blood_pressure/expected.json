@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-13T09:50:00Z",
+  "_captured_run_id": "r_2fd878b206e64024a31e6f0c4e210a6e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 60 observations read from the data set LONGIT.BLOOD.",
+    "NOTE: There were 60 observations read from the data set WORK.BLOOD1.",
+    "NOTE: Convergence criteria met."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

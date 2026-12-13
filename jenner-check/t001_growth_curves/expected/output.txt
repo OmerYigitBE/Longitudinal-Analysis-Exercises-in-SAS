@@ -1,0 +1,596 @@
+                                                   The Jenner System               09:37 Sunday, December 13, 2026     1
+
+                                         Obs    height    child    age    group
+
+                                           1     111.0       1       6      1
+                                           2     116.4       1       7      1
+                                           3     121.7       1       8      1
+                                           4     126.3       1       9      1
+                                           5     130.5       1      10      1
+                                           6     110.0       2       6      1
+                                           7     115.8       2       7      1
+                                           8     121.5       2       8      1
+                                           9     126.6       2       9      1
+                                          10     131.4       2      10      1
+                                          11     113.7       3       6      1
+                                          12     119.7       3       7      1
+                                          13     125.3       3       8      1
+                                          14     130.1       3       9      1
+                                          15     136.0       3      10      1
+                                          16     114.0       4       6      1
+                                          17     118.9       4       7      1
+                                          18     124.6       4       8      1
+                                          19     129.1       4       9      1
+                                          20     134.0       4      10      1
+                                          21     114.5       5       6      1
+                                          22     122.0       5       7      1
+                                          23     126.4       5       8      1
+                                          24     131.2       5       9      1
+                                          25     135.0       5      10      1
+                                          26     112.0       6       6      1
+                                          27     117.3       6       7      1
+                                          28     124.4       6       8      1
+                                          29     129.2       6       9      1
+                                          30     135.2       6      10      1
+                                          31     116.0       7       6      2
+                                          32     122.0       7       7      2
+                                          33     126.6       7       8      2
+                                          34     132.6       7       9      2
+                                          35     137.6       7      10      2
+                                          36     117.6       8       6      2
+                                          37     123.2       8       7      2
+                                          38     129.3       8       8      2
+                                          39     134.5       8       9      2
+                                          40     138.9       8      10      2
+                                          41     121.0       9       6      2
+                                          42     127.3       9       7      2
+                                          43     134.5       9       8      2
+                                          44     139.9       9       9      2
+                                          45     145.4       9      10      2
+                                          46     114.5      10       6      2
+                                          47     119.0      10       7      2
+                                          48     124.0      10       8      2
+                                          49     130.0      10       9      2
+                                          50     135.1      10      10      2
+                                          51     117.4      11       6      2
+                                          52     123.2      11       7      2
+                                          53     129.5      11       8      2
+                                          54     134.5      11       9      2
+                                          55     140.0      11      10      2
+                                          56     113.7      12       6      2
+                                          57     119.7      12       7      2
+                                          58     125.3      12       8      2
+                                          59     130.1      12       9      2
+                                          60     135.9      12      10      2
+                                          61     113.6      13       6      2
+                                          62     119.1      13       7      2
+                                          63     124.8      13       8      2
+                                          64     130.8      13       9      2
+                                          65     136.3      13      10      2
+                                          66     120.4      14       6      3
+                                          67     125.0      14       7      3
+                                          68     132.0      14       8      3
+                                          69     136.6      14       9      3
+                                          70     140.7      14      10      3
+                                          71     120.2      15       6      3
+                                          72     128.5      15       7      3
+                                          73     134.6      15       8      3
+                                          74     141.0      15       9      3
+                                          75     146.5      15      10      3
+                                          76     118.9      16       6      3
+                                          77     125.6      16       7      3
+                                          78     132.1      16       8      3
+                                          79     139.1      16       9      3
+                                          80     144.0      16      10      3
+                                          81     120.7      17       6      3
+                                          82     126.7      17       7      3
+                                          83     133.8      17       8      3
+                                          84     140.7      17       9      3
+                                          85     146.0      17      10      3
+                                          86     121.0      18       6      3
+                                          87     128.1      18       7      3
+                                          88     134.3      18       8      3
+                                          89     140.3      18       9      3
+                                          90     144.0      18      10      3
+                                          91     115.9      19       6      3
+                                          92     121.3      19       7      3
+                                          93     127.4      19       8      3
+                                          94     135.1      19       9      3
+                                          95     141.1      19      10      3
+                                          96     125.1      20       6      3
+                                          97     131.8      20       7      3
+                                          98     141.3      20       8      3
+                                          99     146.8      20       9      3
+                                         100     152.3      20      10      3
+
+                                                   The Jenner System               09:37 Sunday, December 13, 2026     2
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                    WORK.GROWTHGV
+                                       Dependent Variable                 height
+                                       Covariance Structure         Unstructured
+                                       Subject Effect                      child
+                                       Estimation Method                      ML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                        
+
+                         Class       Levels  Values                                            
+                         --------  --------  --------------------------------------------------
+                         child           20  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+                         group            3  1 2 3                                             
+                         age              5  6 7 8 9 10                                        
+
+                                                      Dimensions           
+
+                                            Covariance Parameters        15
+                                            Columns in X                 24
+                                            Columns in Z                  0
+                                            Subjects                     20
+                                            Max Obs per Subject           5
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                
+
+                                    Iteration  Evaluations   -2 Log Like   Criterion
+                                    ---------  -----------  ------------  ----------
+                                            0            1  494.40648596            
+                                            1            1  239.97938687  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Subject   Estimate
+                                             --------  --------  --------
+                                             UN(1,1)   child       5.1910
+                                             UN(2,1)   child       5.8479
+                                             UN(2,2)   child       7.2479
+                                             UN(3,1)   child       7.0247
+                                             UN(3,2)   child       8.3169
+                                             UN(3,3)   child      10.2337
+                                             UN(4,1)   child       6.3238
+                                             UN(4,2)   child       7.6600
+                                             UN(4,3)   child       9.3406
+                                             UN(4,4)   child       8.8596
+                                             UN(5,1)   child       6.1008
+                                             UN(5,2)   child       7.3970
+                                             UN(5,3)   child       9.3120
+                                             UN(5,4)   child       8.9731
+                                             UN(5,5)   child       9.5521
+
+                                             Estimated R Matrix for child 1              
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    5.1910    5.8479    7.0247    6.3238    6.1008
+                                      2    5.8479    7.2479    8.3169    7.6600    7.3970
+                                      3    7.0247    8.3169   10.2337    9.3406    9.3120
+                                      4    6.3238    7.6600    9.3406    8.8596    8.9731
+                                      5    6.1008    7.3970    9.3120    8.9731    9.5521
+
+                                       Estimated R Correlation Matrix for child 1        
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    1.0000    0.9534    0.9638    0.9325    0.8664
+                                      2    0.9534    1.0000    0.9657    0.9559    0.8890
+                                      3    0.9638    0.9657    1.0000    0.9810    0.9418
+                                      4    0.9325    0.9559    0.9810    1.0000    0.9754
+                                      5    0.8664    0.8890    0.9418    0.9754    1.0000
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Log Likelihood            240.0
+                                           AIC (Smaller is Better)      300.0
+                                           AICC (Smaller is Better)     326.9
+                                           BIC (Smaller is Better)      329.9
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                  14      254.43      <.0001
+
+                                              Solution for Fixed Effects                              
+
+                 Effect     group     age       Estimate  Standard Error        DF   t Value  Pr > |t|
+                 ---------  --------  --------  --------  --------------  --------  --------  --------
+                 Intercept                        144.94          1.1682        17    124.08    <.0001
+                 group      1                   -11.2595          1.7195        17     -6.55    <.0001
+                 group      2                    -6.4857          1.6520        17     -3.93    0.0011
+                 group      3                          0               .         .         .         .
+                 age                  6         -24.6286          0.6025        17    -40.87    <.0001
+                 age                  7         -18.2286          0.5353        17    -34.05    <.0001
+                 age                  8         -11.3000          0.4074        17    -27.74    <.0001
+                 age                  9          -5.0000          0.2579        17    -19.39    <.0001
+                 age                  10               0               .         .         .         .
+                 group*age  1         6           3.4786          0.8869        17      3.92    0.0011
+                 group*age  1         7           2.8952          0.7880        17      3.67    0.0019
+                 group*age  1         8           1.6000          0.5997        17      2.67    0.0162
+                 group*age  1         9          0.06667          0.3796        17      0.18    0.8627
+                 group*age  1         10               0               .         .         .         .
+                 group*age  2         6           2.4286          0.8521        17      2.85    0.0111
+                 group*age  2         7           1.7000          0.7571        17      2.25    0.0383
+                 group*age  2         8           0.5571          0.5762        17      0.97    0.3471
+                 group*age  2         9          -0.2571          0.3647        17     -0.71    0.4903
+                 group*age  2         10               0               .         .         .         .
+                 group*age  3         6                0               .         .         .         .
+                 group*age  3         7                0               .         .         .         .
+                 group*age  3         8                0               .         .         .         .
+                 group*age  3         9                0               .         .         .         .
+                 group*age  3         10               0               .         .         .         .
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   group             2        17     19.81    <.0001
+                                   age               4        17   1263.53    <.0001
+                                   group*age         8        17      9.35    <.0001
+                                                   The Jenner System               09:37 Sunday, December 13, 2026     3
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                    WORK.GROWTHGV
+                                       Dependent Variable                 height
+                                       Covariance Structure         Unstructured
+                                       Subject Effect                      child
+                                       Estimation Method                      ML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                        
+
+                         Class       Levels  Values                                            
+                         --------  --------  --------------------------------------------------
+                         child           20  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+                         group            3  1 2 3                                             
+                         age              5  6 7 8 9 10                                        
+
+                                                      Dimensions           
+
+                                            Covariance Parameters        15
+                                            Columns in X                 15
+                                            Columns in Z                  0
+                                            Subjects                     20
+                                            Max Obs per Subject           5
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                
+
+                                    Iteration  Evaluations   -2 Log Like   Criterion
+                                    ---------  -----------  ------------  ----------
+                                            0            1  494.40648596            
+                                            1            1  239.97938687  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Subject   Estimate
+                                             --------  --------  --------
+                                             UN(1,1)   child       5.1910
+                                             UN(2,1)   child       5.8479
+                                             UN(2,2)   child       7.2479
+                                             UN(3,1)   child       7.0247
+                                             UN(3,2)   child       8.3169
+                                             UN(3,3)   child      10.2337
+                                             UN(4,1)   child       6.3238
+                                             UN(4,2)   child       7.6600
+                                             UN(4,3)   child       9.3406
+                                             UN(4,4)   child       8.8596
+                                             UN(5,1)   child       6.1008
+                                             UN(5,2)   child       7.3970
+                                             UN(5,3)   child       9.3120
+                                             UN(5,4)   child       8.9731
+                                             UN(5,5)   child       9.5521
+
+                                             Estimated R Matrix for child 1              
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    5.1910    5.8479    7.0247    6.3238    6.1008
+                                      2    5.8479    7.2479    8.3169    7.6600    7.3970
+                                      3    7.0247    8.3169   10.2337    9.3406    9.3120
+                                      4    6.3238    7.6600    9.3406    8.8596    8.9731
+                                      5    6.1008    7.3970    9.3120    8.9731    9.5521
+
+                                       Estimated R Correlation Matrix for child 1        
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    1.0000    0.9534    0.9638    0.9325    0.8664
+                                      2    0.9534    1.0000    0.9657    0.9559    0.8890
+                                      3    0.9638    0.9657    1.0000    0.9810    0.9418
+                                      4    0.9325    0.9559    0.9810    1.0000    0.9754
+                                      5    0.8664    0.8890    0.9418    0.9754    1.0000
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Log Likelihood            240.0
+                                           AIC (Smaller is Better)      300.0
+                                           AICC (Smaller is Better)     326.9
+                                           BIC (Smaller is Better)      329.9
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                  14      254.43      <.0001
+
+                                              Solution for Fixed Effects                              
+
+                 Effect     group     age       Estimate  Standard Error        DF   t Value  Pr > |t|
+                 ---------  --------  --------  --------  --------------  --------  --------  --------
+                 group*age  1         6           112.53          0.9301        20    120.99    <.0001
+                 group*age  1         7           118.35          1.0991        20    107.68    <.0001
+                 group*age  1         8           123.98          1.3060        20     94.93    <.0001
+                 group*age  1         9           128.75          1.2152        20    105.95    <.0001
+                 group*age  1         10          133.68          1.2618        20    105.95    <.0001
+                 group*age  2         6           116.26          0.8611        20    135.00    <.0001
+                 group*age  2         7           121.93          1.0176        20    119.83    <.0001
+                 group*age  2         8           127.71          1.2091        20    105.63    <.0001
+                 group*age  2         9           133.20          1.1250        20    118.40    <.0001
+                 group*age  2         10          138.46          1.1682        20    118.53    <.0001
+                 group*age  3         6           120.31          0.8611        20    139.71    <.0001
+                 group*age  3         7           126.71          1.0176        20    124.53    <.0001
+                 group*age  3         8           133.64          1.2091        20    110.53    <.0001
+                 group*age  3         9           139.94          1.1250        20    124.39    <.0001
+                 group*age  3         10          144.94          1.1682        20    124.08    <.0001
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   group*age        15        20   8511.09    <.0001
+                                                   The Jenner System               09:37 Sunday, December 13, 2026     4
+
+                                   Obs    height    child    age    group    ageclss
+
+                                     1     111.0       1      0       1         0
+                                     2     116.4       1      1       1         1
+                                     3     121.7       1      2       1         2
+                                     4     126.3       1      3       1         3
+                                     5     130.5       1      4       1         4
+                                     6     110.0       2      0       1         0
+                                     7     115.8       2      1       1         1
+                                     8     121.5       2      2       1         2
+                                     9     126.6       2      3       1         3
+                                    10     131.4       2      4       1         4
+                                    11     113.7       3      0       1         0
+                                    12     119.7       3      1       1         1
+                                    13     125.3       3      2       1         2
+                                    14     130.1       3      3       1         3
+                                    15     136.0       3      4       1         4
+                                    16     114.0       4      0       1         0
+                                    17     118.9       4      1       1         1
+                                    18     124.6       4      2       1         2
+                                    19     129.1       4      3       1         3
+                                    20     134.0       4      4       1         4
+                                    21     114.5       5      0       1         0
+                                    22     122.0       5      1       1         1
+                                    23     126.4       5      2       1         2
+                                    24     131.2       5      3       1         3
+                                    25     135.0       5      4       1         4
+                                    26     112.0       6      0       1         0
+                                    27     117.3       6      1       1         1
+                                    28     124.4       6      2       1         2
+                                    29     129.2       6      3       1         3
+                                    30     135.2       6      4       1         4
+                                    31     116.0       7      0       2         0
+                                    32     122.0       7      1       2         1
+                                    33     126.6       7      2       2         2
+                                    34     132.6       7      3       2         3
+                                    35     137.6       7      4       2         4
+                                    36     117.6       8      0       2         0
+                                    37     123.2       8      1       2         1
+                                    38     129.3       8      2       2         2
+                                    39     134.5       8      3       2         3
+                                    40     138.9       8      4       2         4
+                                    41     121.0       9      0       2         0
+                                    42     127.3       9      1       2         1
+                                    43     134.5       9      2       2         2
+                                    44     139.9       9      3       2         3
+                                    45     145.4       9      4       2         4
+                                    46     114.5      10      0       2         0
+                                    47     119.0      10      1       2         1
+                                    48     124.0      10      2       2         2
+                                    49     130.0      10      3       2         3
+                                    50     135.1      10      4       2         4
+                                    51     117.4      11      0       2         0
+                                    52     123.2      11      1       2         1
+                                    53     129.5      11      2       2         2
+                                    54     134.5      11      3       2         3
+                                    55     140.0      11      4       2         4
+                                    56     113.7      12      0       2         0
+                                    57     119.7      12      1       2         1
+                                    58     125.3      12      2       2         2
+                                    59     130.1      12      3       2         3
+                                    60     135.9      12      4       2         4
+                                    61     113.6      13      0       2         0
+                                    62     119.1      13      1       2         1
+                                    63     124.8      13      2       2         2
+                                    64     130.8      13      3       2         3
+                                    65     136.3      13      4       2         4
+                                    66     120.4      14      0       3         0
+                                    67     125.0      14      1       3         1
+                                    68     132.0      14      2       3         2
+                                    69     136.6      14      3       3         3
+                                    70     140.7      14      4       3         4
+                                    71     120.2      15      0       3         0
+                                    72     128.5      15      1       3         1
+                                    73     134.6      15      2       3         2
+                                    74     141.0      15      3       3         3
+                                    75     146.5      15      4       3         4
+                                    76     118.9      16      0       3         0
+                                    77     125.6      16      1       3         1
+                                    78     132.1      16      2       3         2
+                                    79     139.1      16      3       3         3
+                                    80     144.0      16      4       3         4
+                                    81     120.7      17      0       3         0
+                                    82     126.7      17      1       3         1
+                                    83     133.8      17      2       3         2
+                                    84     140.7      17      3       3         3
+                                    85     146.0      17      4       3         4
+                                    86     121.0      18      0       3         0
+                                    87     128.1      18      1       3         1
+                                    88     134.3      18      2       3         2
+                                    89     140.3      18      3       3         3
+                                    90     144.0      18      4       3         4
+                                    91     115.9      19      0       3         0
+                                    92     121.3      19      1       3         1
+                                    93     127.4      19      2       3         2
+                                    94     135.1      19      3       3         3
+                                    95     141.1      19      4       3         4
+                                    96     125.1      20      0       3         0
+                                    97     131.8      20      1       3         1
+                                    98     141.3      20      2       3         2
+                                    99     146.8      20      3       3         3
+                                   100     152.3      20      4       3         4
+
+                                                   The Jenner System               09:37 Sunday, December 13, 2026     5
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                        WORK.TEST
+                                       Dependent Variable                 height
+                                       Covariance Structure         Unstructured
+                                       Subject Effect                      child
+                                       Estimation Method                      ML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information                        
+
+                         Class       Levels  Values                                            
+                         --------  --------  --------------------------------------------------
+                         child           20  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+                         group            3  1 2 3                                             
+                         ageclss          5  0 1 2 3 4                                         
+
+                                                      Dimensions           
+
+                                            Covariance Parameters        15
+                                            Columns in X                  6
+                                            Columns in Z                  0
+                                            Subjects                     20
+                                            Max Obs per Subject           5
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                
+
+                                    Iteration  Evaluations   -2 Log Like   Criterion
+                                    ---------  -----------  ------------  ----------
+                                            0            1  495.89020840            
+                                            1            2  279.52198695  0.05726147
+                                            2            1  276.50632379  0.01876297
+                                            3            1  275.53318040  0.00266297
+                                            4            1  275.40168477  0.00007341
+                                            5            1  275.39826525  0.00000007
+                                            6            1  275.39826194  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm  Subject   Estimate
+                                             --------  --------  --------
+                                             UN(1,1)   child       8.3336
+                                             UN(2,1)   child       9.2121
+                                             UN(2,2)   child      10.9370
+                                             UN(3,1)   child      10.9714
+                                             UN(3,2)   child      12.6383
+                                             UN(3,3)   child      15.2964
+                                             UN(4,1)   child       9.7768
+                                             UN(4,2)   child      11.4137
+                                             UN(4,3)   child      13.7401
+                                             UN(4,4)   child      12.6910
+                                             UN(5,1)   child       8.0299
+                                             UN(5,2)   child       9.6365
+                                             UN(5,3)   child      11.9267
+                                             UN(5,4)   child      11.2066
+                                             UN(5,5)   child      11.0842
+
+                                             Estimated R Matrix for child 1              
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    8.3336    9.2121   10.9714    9.7768    8.0299
+                                      2    9.2121   10.9370   12.6383   11.4137    9.6365
+                                      3   10.9714   12.6383   15.2964   13.7401   11.9267
+                                      4    9.7768   11.4137   13.7401   12.6910   11.2066
+                                      5    8.0299    9.6365   11.9267   11.2066   11.0842
+
+                                       Estimated R Correlation Matrix for child 1        
+
+                                    Row      Col1      Col2      Col3      Col4      Col5
+                               --------  --------  --------  --------  --------  --------
+                                      1    1.0000    0.9649    0.9717    0.9507    0.8355
+                                      2    0.9649    1.0000    0.9771    0.9688    0.8752
+                                      3    0.9717    0.9771    1.0000    0.9862    0.9160
+                                      4    0.9507    0.9688    0.9862    1.0000    0.9449
+                                      5    0.8355    0.8752    0.9160    0.9449    1.0000
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Log Likelihood            275.4
+                                           AIC (Smaller is Better)      317.4
+                                           AICC (Smaller is Better)     329.2
+                                           BIC (Smaller is Better)      338.3
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                  14      220.49      <.0001
+
+                                              Solution for Fixed Effects                         
+
+                      Effect     group     Estimate  Standard Error        DF   t Value  Pr > |t|
+                      ---------  --------  --------  --------------  --------  --------  --------
+                      group      1           110.69          0.5916        17    187.09    <.0001
+                      group      2           115.46          0.5477        17    210.79    <.0001
+                      group      3           117.99          0.5477        17    215.41    <.0001
+                      group*age  1           5.2503          0.1492        17     35.19    <.0001
+                      group*age  2           5.6202          0.1381        17     40.69    <.0001
+                      group*age  3           6.5309          0.1381        17     47.29    <.0001
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                   Effect       Num DF    Den DF   F Value    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   group             3        17  41946.52    <.0001
+                                   group*age         3        17   1710.16    <.0001

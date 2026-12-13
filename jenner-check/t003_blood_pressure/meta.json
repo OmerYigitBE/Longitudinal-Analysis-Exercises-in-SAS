@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_blood_pressure",
+  "source_file": "Exercise 5 - Blood Pressure Data.sas",
+  "source_blob_sha": "529ab441d6da8e1e294137fce52e549973685e94",
+  "source_commit": "462fb6fac8d54d9e48f183a6cf69a222a6ac729a",
+  "notes": "Libname path redirected to ./ and growth/blood data rebuilt as datalines in autoexec; a subset of statements kept verbatim."
+}

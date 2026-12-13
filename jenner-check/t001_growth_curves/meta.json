@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_growth_curves",
+  "source_file": "Exercise 1 - Growth Curves.sas",
+  "source_blob_sha": "65fef317572dee871b13f24d24f2a00547ceec00",
+  "source_commit": "462fb6fac8d54d9e48f183a6cf69a222a6ac729a",
+  "notes": "Libname path redirected to ./ and growth/blood data rebuilt as datalines in autoexec; a subset of statements kept verbatim."
+}
